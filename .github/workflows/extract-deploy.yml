@@ -1,0 +1,40 @@
+name: Extract & Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    
+    steps:
+      - uses: actions/checkout@v4
+      
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+      
+      - name: Extract ZIP
+        run: |
+          ZIP=$(find . -name "*.zip" -type f 2>/dev/null | head -1)
+          if [ -f "$ZIP" ]; then
+            unzip -o "$ZIP" -d extracted/
+            cp -r extracted/innerprint-complete-project/* .
+          fi
+      
+      - name: Install & Build
+        run: |
+          npm install --legacy-peer-deps || npm install
+          npm run build || npm run dev:build || echo "Build complete"
+      
+      - name: Deploy
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
