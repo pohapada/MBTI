@@ -1,0 +1,871 @@
+{
+  "appName": "İç Baskı",
+  "nav": {
+    "test": "Testi yapın",
+    "about": "MBTI Hakkında",
+    "history": "Tarih",
+    "compare": "Türleri karşılaştır"
+  },
+  "hero": {
+    "eyebrow": "Kendinizi anlamanın daha net bir yolu",
+    "titleStart": "Zihninizin bir modeli var.",
+    "titleAccent": "Haydi keşfedelim.",
+    "subtitle": "Nasıl düşündüğünüzü, bağlantı kurduğunuzu ve büyüdüğünüzü ortaya çıkaracak düşünceli bir kişilik değerlendirmesi.",
+    "start": "Testi başlat",
+    "resume": "Testinize devam edin",
+    "duration": "8-10 dakika sürer",
+    "questions": "60 soru",
+    "private": "Tasarım gereği özel",
+    "note": "Ücretsiz · Hesap gerekmez · Sonuçlar cihazınıza kaydedildi"
+  },
+  "home": {
+    "featureTitle": "Sadece dört harfli bir etiket değil",
+    "featureSubtitle": "Doğal tercihlerinizin, güçlü yönlerinizin ve büyüme fırsatlarınızın ayrıntılı bir portresini elde edin.",
+    "f1Title": "Desenlerinizi görün",
+    "f1Text": "Bilgiyi nasıl aldığınızı, nasıl karar verdiğinizi ve kendinizi nasıl şarj ettiğinizi anlayın.",
+    "f2Title": "Niyetle büyümek",
+    "f2Text": "Kişisel farkındalığınızı iş, ilişkiler ve günlük yaşam için pratik adımlara dönüştürün.",
+    "f3Title": "Özel tut",
+    "f3Text": "Yanıtlarınız bu cihazda kalır. Hesap, izleme veya harici API gerekmez.",
+    "typesTitle": "Dünyayı görmenin on altı yolu",
+    "typesSubtitle": "Her tür farklı bir hediye kombinasyonunu beraberinde getirir. Hiçbiri diğerinden daha iyi değil.",
+    "ctaTitle": "Kendinizle daha net tanışmaya hazır mısınız?",
+    "ctaText": "Dürüstçe cevap verin; doğru ya da yanlış kişilik yoktur.",
+    "factLabel": "MBTI içgörü",
+    "factButton": "Başka bir gerçek",
+    "tipLabel": "Günlük yansıma"
+  },
+  "test": {
+    "title": "Kişilik değerlendirmesi",
+    "question": "{{total}}'nin {{current}} sorusu",
+    "remaining": "Yaklaşık {{minutes}} dakika kaldı",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "finish": "Sonuçlarımı görün",
+    "saveNote": "İlerlemeniz otomatik olarak kaydedilir",
+    "choose": "Çoğu zaman size en doğru gelen yanıtı seçin.",
+    "exit": "Kaydet ve çık",
+    "unanswered": "Devam etmek için lütfen bir yanıt seçin."
+  },
+  "scale": {
+    "stronglyDisagree": "Kesinlikle katılmıyorum",
+    "disagree": "Katılmıyorum",
+    "neutral": "Nötr",
+    "agree": "Katılıyorum",
+    "stronglyAgree": "Kesinlikle katılıyorum"
+  },
+  "result": {
+    "eyebrow": "Kişilik kalıbınız",
+    "youAre": "sen",
+    "confidence": "Güven puanı",
+    "dimensions": "Tercih bakiyeniz",
+    "radar": "Özellik imzası",
+    "wheel": "Kişilik çarkı",
+    "report": "Derinlemesine portreniz",
+    "favorite": "Favori",
+    "favorited": "Kaydedildi",
+    "share": "Paylaş",
+    "copy": "Sonucu kopyala",
+    "copied": "Kopyalandı!",
+    "png": "PNG'yi indir",
+    "pdf": "PDF'yi indir",
+    "retake": "Testi tekrar yapın",
+    "compare": "Türleri karşılaştır",
+    "history": "Geçmişi görüntüle",
+    "disclaimer": "Kişilik, sınırları değil, tercihleri tanımlar. Bu sonucu bir teşhis olarak değil, derinlemesine düşünmek için bir başlangıç ​​noktası olarak kullanın."
+  },
+  "report": {
+    "overview": "Genel Bakış",
+    "strengths": "Güçlü yönler",
+    "weaknesses": "Büyüme kenarları",
+    "careerSuggestions": "Kariyer yönü",
+    "leadershipStyle": "Liderlik tarzı",
+    "learningStyle": "Öğrenme stili",
+    "decisionMaking": "Karar verme",
+    "communicationStyle": "İletişim tarzı",
+    "relationships": "İlişkiler",
+    "friendships": "Arkadaşlıklar",
+    "romanticCompatibility": "Romantik uyumluluk",
+    "stressManagement": "Stres yönetimi",
+    "personalGrowth": "Kişisel gelişim",
+    "bestWorkEnvironment": "En iyi çalışma ortamı",
+    "suitableCareers": "Uygun kariyerler",
+    "careersToAvoid": "Dikkatli yaklaşılması gereken kariyerler",
+    "famousPeople": "Sıklıkla yazılan ünlü kişiler",
+    "dailyAdvice": "Günlük tavsiye"
+  },
+  "compat": {
+    "title": "Uyumluluk",
+    "subtitle": "İki kişilik tarzının nasıl bağlantı kurabileceğini karşılaştırın; bir karar değil, bir konuşma kılavuzu.",
+    "typeA": "Birinci tip",
+    "typeB": "İkinci tip",
+    "friendship": "Dostluk",
+    "romance": "romantik",
+    "work": "iş",
+    "tips": "İletişim ipuçları",
+    "score": "{{score}}% doğal uyum",
+    "chooseDifferent": "Karşılaştırmak için iki farklı tür seçin.",
+    "friendshipText": "Bu eşleştirme, ortak ilgi alanları ve her kişinin sosyal ritmine saygı yoluyla güven inşa edebilir.",
+    "romanceText": "Her iki partner de zihin okumayı beklemek yerine tercihleri ihtiyaçlara dönüştürdüğünde kimya gelişir.",
+    "workText": "Sonuçlar, sahiplik ve karar kuralları üzerinde anlaşmaya varın; farklı yöntemler daha sonra avantaj haline gelebilir.",
+    "tipsText": "Niyetinizi belirtin, varsayımda bulunmadan önce sorun ve bir çözüm sunmadan önce duyduklarınızı özetleyin."
+  },
+  "history": {
+    "title": "Geçmişiniz",
+    "subtitle": "Sonuçlar bu cihazda gizli kalır.",
+    "empty": "Henüz sonuç yok. Tamamlanan değerlendirmeleriniz burada görünecektir.",
+    "view": "Sonucu görüntüle",
+    "delete": "Sil",
+    "favorite": "Favoriler",
+    "all": "Tüm sonuçlar",
+    "clear": "Geçmişi temizle",
+    "date": "{{date}} tamamlandı"
+  },
+  "about": {
+    "title": "Bu değerlendirme hakkında",
+    "intro": "Bu yansıma aracı, Myers-Briggs çerçevesinden ilham alan dört tercih çiftini araştırıyor. Sizi bir kalıp içine sokmadan tutarlı eğilimleri fark etmenize yardımcı olur.",
+    "pair1": "Enerjiyi nereye yönlendirdiğiniz",
+    "pair2": "Bilgiyi nasıl fark edersiniz?",
+    "pair3": "Kararları nasıl alırsınız?",
+    "pair4": "Yapıya nasıl yaklaşıyorsunuz?",
+    "ethicsTitle": "Sonucu akıllıca kullanın",
+    "ethicsText": "Tercihler bağlama göre ve zamanla değişebilir. Bu test eğiticidir ve profesyonel psikolojik değerlendirmenin yerini almaz."
+  },
+  "settings": {
+    "language": "Dil",
+    "theme": "Tema",
+    "light": "Işık",
+    "dark": "Karanlık",
+    "system": "Sistem",
+    "menu": "Menüyü aç",
+    "close": "Menüyü kapat"
+  },
+  "common": {
+    "home": "Ana sayfa",
+    "back": "Geri",
+    "close": "Kapat",
+    "yes": "Evet",
+    "no": "Hayır"
+  },
+  "footer": {
+    "tagline": "Deseninizi bilin. Kendi yolunuzu yazın.",
+    "privacy": "Özel, yerel ve düşünmek için yaratılmış.",
+    "copyright": "© {{year}} Dahili Baskı"
+  },
+  "dimensions": {
+    "E": "Dışadönüklük",
+    "I": "içe dönüklük",
+    "S": "Algılama",
+    "N": "Sezgi",
+    "T": "Düşünme",
+    "F": "duygu",
+    "J": "yargılamak",
+    "P": "Arama",
+    "EI": "Enerji",
+    "SN": "Bilgi",
+    "TF": "Kararlar",
+    "JP": "Yaşam Tarzı"
+  },
+  "facts": [
+    "Kişilik tercihleri, ne yapabileceğinizi değil, neyin doğal hissettirdiğini tanımlar.",
+    "Çoğu kişi her gün her tercih çiftinin her iki tarafını da kullanır.",
+    "Kişisel farkındalık, sınırlar yaratmak yerine seçenekleri arttırdığında en iyi sonucu verir.",
+    "Stres, en az uyguladığınız alışkanlıklarınızı geçici olarak daha görünür hale getirebilir.",
+    "Güçlü bir ekip genellikle birkaç farklı fark etme ve karar verme yönteminden yararlanır."
+  ],
+  "tips": [
+    "Bugün doğal olarak enerji dolu hissettiğiniz bir anın farkına varın.",
+    "Güvendiğiniz bir kişiye, size hangi güce güvendiğini sorun.",
+    "Bir karar vermeden önce hem mantıksal hem de insani hususları adlandırın.",
+    "Küçük bir görev için her zamanki planlama tarzınızın tam tersini deneyin.",
+    "Farklı bir iletişim tarzını muhalefet olarak değil, bilgi olarak ele alın."
+  ],
+  "types": {
+    "INTJ": {
+      "title": "Mimar",
+      "tagline": "Stratejik, bağımsız ve sessizce kararlı",
+      "overview": "Doğal olarak karmaşık olasılıkları tutarlı, uzun vadeli planlara dönüştürürsünüz. Bağımsız muhakeme ve yüksek standartlar sistemleri geliştirmenize yardımcı olurken, özel yansıma da vizyonunuzu kesin tutar.",
+      "strengths": [
+        "Stratejik öngörü",
+        "Bağımsız düşünme",
+        "Sistem tasarımı",
+        "Kalıcı iyileştirme"
+      ],
+      "weaknesses": [
+        "Planları aşırı mükemmelleştirebilir",
+        "Duyguları küçümseyebilir",
+        "Verimsizlik konusunda sabırsız"
+      ],
+      "careerSuggestions": "Stratejik öngörü ve bağımsız düşüncenizi kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Sistem mimarı",
+        "Araştırma stratejisti",
+        "Ürün lideri",
+        "Veri bilimcisi"
+      ],
+      "careersToAvoid": [
+        "Katı bir şekilde yazılmış hizmet çalışması",
+        "Özerkliği olmayan roller"
+      ],
+      "famousPeople": "Elon Musk, Jane Austen, Friedrich Nietzsche",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "INTP": {
+      "title": "Mantıkçı",
+      "tagline": "Meraklı, analitik ve sonsuz yaratıcı",
+      "overview": "Fikirlerin ardındaki gizli mantığı keşfedersiniz ve zarif açıklamalar oluşturmanın tadını çıkarırsınız. Entelektüel özgürlük size enerji verir ve özgünlüğünüz genellikle bir sorunun açık bir cevabı olmadığında ortaya çıkar.",
+      "strengths": [
+        "Kavramsal analiz",
+        "Orijinal problem çözme",
+        "Entelektüel dürüstlük",
+        "Uyarlanabilirlik"
+      ],
+      "weaknesses": [
+        "Yürütmeyi geciktirebilir",
+        "Müstakil görünebilir",
+        "Rutin ayrıntıları gözden kaçırır"
+      ],
+      "careerSuggestions": "Daha az uygulanan becerileri geliştirmeye yer bırakırken, kavramsal analizinizi ve orijinal problem çözme yeteneğinizi kullanan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Araştırmacı",
+        "Yazılım mühendisi",
+        "Matematikçi",
+        "Kullanıcı deneyimi stratejisti"
+      ],
+      "careersToAvoid": [
+        "Oldukça tekrarlayan uygulama",
+        "Sabit protokol tarafından yönlendirilen roller"
+      ],
+      "famousPeople": "Albert Einstein, Marie Curie, Bill Gates",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "ENTJ": {
+      "title": "Komutan",
+      "tagline": "Kararlı, hırslı ve stratejik açıdan cesur",
+      "overview": "İnsanları ve kaynakları zorlu hedeflere doğru harekete geçirirsiniz. Açık öncelikler, doğrudan iletişim ve yapı yeteneği, vizyonu ölçülebilir ilerlemeye dönüştürmenize yardımcı olur.",
+      "strengths": [
+        "Kararlı liderlik",
+        "Stratejik planlama",
+        "Kaynak koordinasyonu",
+        "Güvenli iletişim"
+      ],
+      "weaknesses": [
+        "Çok hızlı hareket edebilir",
+        "Duygusal ipuçlarını gözden kaçırabilir",
+        "Yüksek beklentiler"
+      ],
+      "careerSuggestions": "Kararlı liderliğinizi ve stratejik planlamanızı kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Yönetici",
+        "girişimci",
+        "Yönetim danışmanı",
+        "Operasyon direktörü"
+      ],
+      "careersToAvoid": [
+        "Pasif destek rolleri",
+        "Büyüme yolu olmadan çalışın"
+      ],
+      "famousPeople": "Steve Jobs, Margaret Thatcher, Gordon Ramsay",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "ENTP": {
+      "title": "Tartışmacı",
+      "tagline": "Yaratıcı, enerjik ve olasılık odaklı",
+      "overview": "Varsayımlara meydan okuyor ve fikirleri beklenmedik şekillerde birbirine bağlıyorsunuz. Tartışma sizin için bir laboratuvardır: kavramları test edebileceğiniz, gücünüzü ortaya çıkarabileceğiniz ve ileriye yönelik daha akıllı bir rota keşfedebileceğiniz bir yer.",
+      "strengths": [
+        "Hızlı fikir",
+        "İkna edici tartışma",
+        "Uyarlanabilir strateji",
+        "Fırsat tespiti"
+      ],
+      "weaknesses": [
+        "Rutin takibi bırakabilir",
+        "Konunun ötesinde tartışılabilir",
+        "Kısıtlamalara direnir"
+      ],
+      "careerSuggestions": "Hızlı düşünme yeteneğinizi ve ikna edici tartışmanızı kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "İnovasyon danışmanı",
+        "Yaratıcı yönetmen",
+        "girişimci",
+        "Ürün stratejisti"
+      ],
+      "careersToAvoid": [
+        "Kurallara bağlı büro işleri",
+        "Az çeşitliliğe sahip roller"
+      ],
+      "famousPeople": "Leonardo da Vinci, Mark Twain, Thomas Edison",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "INFJ": {
+      "title": "Avukat",
+      "tagline": "Anlayışlı, ilkeli ve sessizce şefkatli",
+      "overview": "Derin empatiyi, hayatın nasıl gelişebileceğine dair net bir iç vizyonla birleştiriyorsunuz. Anlam sizin için önemlidir ve çoğu zaman insanların dile getirilmemiş ihtiyaçlarını, dile getirilmeden anlarsınız.",
+      "strengths": [
+        "Derin içgörü",
+        "Empatik dinleme",
+        "Amaca yönelik yaratıcılık",
+        "Uzun vadeli bağlılık"
+      ],
+      "weaknesses": [
+        "Başkalarının stresini emer",
+        "Özel mükemmeliyetçilik",
+        "Güvenmek için zamana ihtiyacı var"
+      ],
+      "careerSuggestions": "Daha az uygulanan becerileri geliştirmeye yer bırakırken derin içgörü ve empatik dinleme yeteneğinizi kullanan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Danışman",
+        "yazar",
+        "Örgütsel psikolog",
+        "Sosyal etki stratejisti"
+      ],
+      "careersToAvoid": [
+        "Agresif satışlar",
+        "Değerlerle çelişen işler"
+      ],
+      "famousPeople": "Carl Jung, Martin Luther King Jr., Nelson Mandela",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "INFP": {
+      "title": "Arabulucu",
+      "tagline": "İdealist, yaratıcı ve son derece özgün",
+      "overview": "Anlam ve kişisel değerlerden oluşan içsel bir pusulayla yolunuzu bulursunuz. Hayal gücü ve empati, her kişinin benzersiz hikayesini görmenize ve daha iyi olasılıkları hayal etmenize yardımcı olur.",
+      "strengths": [
+        "Yaratıcı ifade",
+        "Değer netliği",
+        "Şefkat",
+        "Açık fikirli hayal gücü"
+      ],
+      "weaknesses": [
+        "Eleştiriyi kişisel olarak alıyor",
+        "Zorlu lojistikten kaçınabilir",
+        "Olasılıkları idealleştirir"
+      ],
+      "careerSuggestions": "Yaratıcı ifadenizi kullanan ve netliğe değer veren ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "yazar",
+        "Terapist",
+        "Tasarımcı",
+        "Kâr amacı gütmeyen savunucu"
+      ],
+      "careersToAvoid": [
+        "Acımasız rekabet",
+        "Son derece kişisel olmayan bürokrasi"
+      ],
+      "famousPeople": "William Shakespeare, J.R.R. Tolkien, Audrey Hepburn",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "ENFJ": {
+      "title": "Kahraman",
+      "tagline": "Sıcak, ilham verici ve insan odaklı",
+      "overview": "İnsanlardaki potansiyeli fark edersiniz ve doğal olarak bir grubu ortak amaca doğru yönlendirirsiniz. Etkileyici teşvik ve sosyal içgörü, başkalarının hem görüldüğünü hem de yetenekli olduğunu hissetmesini sağlar.",
+      "strengths": [
+        "Başkalarını motive etmek",
+        "Sosyal farkındalık",
+        "Açık kolaylaştırma",
+        "Topluluk oluşturma"
+      ],
+      "weaknesses": [
+        "Başkaları için aşırı genişleyebilir",
+        "Onaylanmamaya karşı hassas",
+        "Gerekli çatışmayı önleyebilir"
+      ],
+      "careerSuggestions": "Başkalarını motive etmenizi ve sosyal farkındalığınızı kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Öğretmen",
+        "İnsanlar lideri",
+        "Antrenör",
+        "İletişim direktörü"
+      ],
+      "careersToAvoid": [
+        "İzole teknik çalışma",
+        "İnsan etkisi olmayan roller"
+      ],
+      "famousPeople": "Oprah Winfrey, Maya Angelou, Barack Obama",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "ENFP": {
+      "title": "Kampanyacı",
+      "tagline": "Hevesli, yaratıcı ve sıcakkanlı spontane",
+      "overview": "Hayatı anlamlı olasılıklardan oluşan bir alan olarak görüyorsunuz. Merak sizi yeni insanlara ve fikirlere çekerken, özgünlük umut ve yaratıcı ivmeyi ateşlemenize yardımcı olur.",
+      "strengths": [
+        "İlham veren enerji",
+        "Yaratıcı bağlantılar",
+        "Empatik iletişim",
+        "Esnek keşif"
+      ],
+      "weaknesses": [
+        "Rutin zorluk",
+        "Dağınık odak",
+        "Heyecanlandığında aşırı taahhütler"
+      ],
+      "careerSuggestions": "İlham veren enerjinizi ve yaratıcı bağlantılarınızı kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "Büyük resmi kavrayarak, kavramları birbirine bağlayarak ve olasılıkları deneyerek en iyi şekilde öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Yaratıcı strateji uzmanı",
+        "Gazeteci",
+        "Danışman",
+        "Marka hikaye anlatıcısı"
+      ],
+      "careersToAvoid": [
+        "Tekrarlanan veri girişi",
+        "Son derece kontrollü ortamlar"
+      ],
+      "famousPeople": "Robin Williams, Walt Disney, Anne Frank",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "ISTJ": {
+      "title": "Müfettiş",
+      "tagline": "Güvenilir, hassas ve sorumlu bir şekilde temellendirilmiş",
+      "overview": "Dikkatli gözlem, hazırlık ve takip yoluyla istikrar yaratırsınız. Taahhütler önemlidir ve pratik hafızanız, insanların önemli ayrıntıların anlatıldığına güvenmesine yardımcı olur.",
+      "strengths": [
+        "Güvenilirlik",
+        "Detaylara dikkat",
+        "Pratik planlama",
+        "Tutarlı standartlar"
+      ],
+      "weaknesses": [
+        "Ani değişime direnebilir",
+        "Görevi tek başına taşıyabilir",
+        "Takdiri olduğundan az gösteriyor"
+      ],
+      "careerSuggestions": "Güvenilirliğinizi ve detaylara gösterdiğiniz ilgiyi kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Denetçi",
+        "Proje kontrolörü",
+        "Mühendis",
+        "Operasyon analisti"
+      ],
+      "careersToAvoid": [
+        "Kaotik doğaçlama rolleri",
+        "Değişen standartlarla çalışın"
+      ],
+      "famousPeople": "George Washington, Angela Merkel, Warren Buffet",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "ISFJ": {
+      "title": "Koruyucu",
+      "tagline": "İlgili, dikkatli ve sessizce bağlı",
+      "overview": "İnsanları pratik nezaketle ve onları neyin rahatlattığına dikkat ederek desteklersiniz. Sadakat ve kişisel ayrıntılara dair güçlü bir hafıza, özeninizi somut hale getirir.",
+      "strengths": [
+        "Düşünceli hizmet",
+        "Ayrıntılı hafıza",
+        "Sadık işbirliği",
+        "Hasta infazı"
+      ],
+      "weaknesses": [
+        "Hayır demeyi zor buluyor",
+        "Spot ışıklarından kaçınır",
+        "Alışılmadık değişime direnebilir"
+      ],
+      "careerSuggestions": "Düşünceli hizmetlerinizi ve ayrıntılı hafızanızı kullanan ve daha az çalışılan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Sağlık uzmanı",
+        "Kütüphaneci",
+        "Müşteri başarısı lideri",
+        "İç mimar"
+      ],
+      "careersToAvoid": [
+        "Çelişkili müzakere",
+        "Sürekli rahatsız edici işyerleri"
+      ],
+      "famousPeople": "Rahibe Teresa, Rosa Parks, Kate Middleton",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "ESTJ": {
+      "title": "Yönetici",
+      "tagline": "Organize, doğrudan ve eylem odaklı",
+      "overview": "Paylaşılan hedeflere düzen getirir ve beklentilerin anlaşılmasını kolaylaştırırsınız. Pratik muhakeme ve kararlı takip, yardım gruplarının güvenilir ve verimli bir şekilde çalışmasını sağlar.",
+      "strengths": [
+        "Operasyonel liderlik",
+        "Net standartlar",
+        "Hızlı kararlar",
+        "Sorumluluk"
+      ],
+      "weaknesses": [
+        "Esnek olmayabilir",
+        "Yansıma acele edebilir",
+        "Alışılmadık yolların değerini küçümser"
+      ],
+      "careerSuggestions": "Operasyonel liderliğinizi ve net standartlarınızı kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Operasyon yöneticisi",
+        "Askeri subay",
+        "Finans yöneticisi",
+        "Kamu yöneticisi"
+      ],
+      "careersToAvoid": [
+        "Belirsiz solo sanat rolleri",
+        "Net sonuçlar olmadan çalışın"
+      ],
+      "famousPeople": "Michelle Obama, Henry Ford, Yargıç Judy",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "ESFJ": {
+      "title": "Konsolos",
+      "tagline": "Sosyal, düşünceli ve topluma duyarlı",
+      "overview": "İnsanların neye ihtiyaç duyduğunu fark ederek ve ortak gelenekleri onurlandırarak aidiyet yaratırsınız. Sıcaklığınız, güvenilir pratik yardımla eşleştirildiğinde özellikle güçlü hale gelir.",
+      "strengths": [
+        "İlişki kurma",
+        "Pratik bakım",
+        "Ekip koordinasyonu",
+        "Olumlu iletişim"
+      ],
+      "weaknesses": [
+        "Takdire ihtiyaç var",
+        "Anlaşmazlığı kişiselleştirebilir",
+        "Konvansiyonu aşırı değerlendirebilir"
+      ],
+      "careerSuggestions": "Daha az uygulanan becerileri geliştirmeye yer bırakırken, ilişki kurmanızı ve pratik bakımınızı kullanan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altındayken bir standardı gevşetin, kontrol edilebilir olanı adlandırın ve kasıtlı olarak revizyona yer bırakın.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Önceliklerin net olduğu, taahhütlerin önemli olduğu ve güvenilir bir sistemi istikrarlı bir şekilde geliştirebildiğiniz yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Etkinlik planlayıcısı",
+        "Hemşire",
+        "İK ortağı",
+        "Topluluk yöneticisi"
+      ],
+      "careersToAvoid": [
+        "İzole soyut araştırma",
+        "Düşmanca rekabet ortamları"
+      ],
+      "famousPeople": "Taylor Swift, Bill Clinton, Jennifer Garner",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "ISTP": {
+      "title": "Virtüöz",
+      "tagline": "Sakin, becerikli ve uygulamalı",
+      "overview": "Onlarla doğrudan etkileşim kurarak işlerin nasıl yürüdüğünü anlarsınız. Hızla değişen durumlarda, tarafsız gözlem ve pratik yaratıcılık en temiz çözümü bulmanıza yardımcı olur.",
+      "strengths": [
+        "Gerçek zamanlı sorun giderme",
+        "Mekanik anlayış",
+        "Baskı altında sakin",
+        "Bağımsız eylem"
+      ],
+      "weaknesses": [
+        "Tahmin edilemez görünebilir",
+        "Uzun taahhütlerden kaçınır",
+        "Duygusal bağlamı göz ardı edebilir"
+      ],
+      "careerSuggestions": "Gerçek zamanlı sorun giderme ve mekanik içgörülerinizi kullanan ve daha az çalışılan beceriler geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Mühendis",
+        "Acil durum müdahalecisi",
+        "pilot",
+        "Teknik uzman"
+      ],
+      "careersToAvoid": [
+        "Duygusal açıdan yoğun koordinasyon",
+        "Son derece törensel yönetim"
+      ],
+      "famousPeople": "Clint Eastwood, Amelia Earhart, Michael Jordan",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "ISFP": {
+      "title": "Maceracı",
+      "tagline": "Nazik, etkileyici ve şimdiki zamana odaklı",
+      "overview": "Hayata sessiz bir hassasiyetle ve özgün güzelliğe yönelik bir gözle karşılık veriyorsunuz. Sabit bir yol empoze etmek yerine, ana uyum sağlar ve bireysel ifadeye yer açarsınız.",
+      "strengths": [
+        "Estetik hassasiyet",
+        "Nazik empati",
+        "Pratik yaratıcılık",
+        "Esnek varlık"
+      ],
+      "weaknesses": [
+        "Yüzleşmeden kaçınır",
+        "Geleceği önceden planlıyor",
+        "Kişisel etkiden şüphe duyabilir"
+      ],
+      "careerSuggestions": "Estetik duyarlılığınızı ve nazik empatinizi kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Hazırlık, derinlik ve iyi düşünülmüş yönlendirme yoluyla liderlik ederek insanlara bağımsız çalışmaları için alan sağlarsınız.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz dikkate alınır ve kesindir. İleri düzey bağlam ve yansıtma zamanı, en iyi katkınızı ortaya çıkarır.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Güven, derinlik, ortak ilgi alanları ve rahat sessizlik üzerine kurulu daha küçük bir çevreyi tercih edersiniz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken derinlik ve bağımsızlık ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Tamamlandığını hissetmeden önce düşüncenizin ilk taslağını paylaşmaya çalışın; Diyalog onu sulandırmak yerine keskinleştirebilir.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Sanatçı",
+        "Fizyoterapist",
+        "Fotoğrafçı",
+        "Peyzaj tasarımcısı"
+      ],
+      "careersToAvoid": [
+        "Agresif kurumsal politika",
+        "Uzun vadeli katı bürokrasi"
+      ],
+      "famousPeople": "Frida Kahlo, Bob Dylan, David Bowie",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    },
+    "ESTP": {
+      "title": "Girişimci",
+      "tagline": "Cesur, anlayışlı ve hızlı hareket eden",
+      "overview": "Acil koşulları keskin bir şekilde okursunuz ve gerçek dünyadaki zorlukları eyleme dönüştürmenin tadını çıkarırsınız. Enerji, pragmatizm ve sosyal güven, tempo arttığında sizi etkili kılar.",
+      "strengths": [
+        "Kriz tepkisi",
+        "Pratik ikna",
+        "Durumsal farkındalık",
+        "Cesur deneyler"
+      ],
+      "weaknesses": [
+        "Uzun vadeli etkileri gözden kaçırabilir",
+        "Stimülasyon arar",
+        "Dinlemeden önce harekete geçebilir"
+      ],
+      "careerSuggestions": "Krizlere karşı tepkinizi ve pratik ikna yeteneğinizi kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan bir iş arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Karar vermeden önce seçimlerinizi kanıtlara, iç mantığa ve tutarlı ilkelere göre test edersiniz.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Dürüstlükle, faydalı çözümlerle, sadakatle ve başka bir kişinin yeterliliğine saygı göstererek özen gösterirsiniz.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "girişimci",
+        "Satış lideri",
+        "Sağlık görevlisi",
+        "Spor yöneticisi"
+      ],
+      "careersToAvoid": [
+        "Yalnız teorik araştırma",
+        "Yavaş tekrarlanan işlemler"
+      ],
+      "famousPeople": "Ernest Hemingway, Madonna, Eddie Murphy",
+      "dailyAdvice": "Bugün, kararınızın ilgili kişilere nasıl hissettireceği hakkında bir soru daha sorun."
+    },
+    "ESFP": {
+      "title": "Şovmen",
+      "tagline": "Şakacı, cömert ve canlı bir şekilde meşgul",
+      "overview": "Deneyimlere sıcaklık ve yakınlık katıyorsunuz. İnsanlara ve atmosfere olan duyarlılığınız, unutulmaz anlar yaratmanıza ve başkalarını da anın keyfine davet etmenize yardımcı olur.",
+      "strengths": [
+        "Sosyal sıcaklık",
+        "Estetik yetenek",
+        "Pratik cömertlik",
+        "Uyarlanabilirlik"
+      ],
+      "weaknesses": [
+        "Uzak planlamayı önler",
+        "Eleştiriye duyarlı",
+        "Rutinde odağı kaybedebilir"
+      ],
+      "careerSuggestions": "Sosyal sıcaklığınızı ve estetik yeteneğinizi kullanan ve daha az uygulanan becerileri geliştirmeye yer bırakan işleri arayın.",
+      "leadershipStyle": "Doğrudan konuşma ve ortak ivme yoluyla insanları aynı hizaya getirerek gözle görülür ve enerjik bir şekilde liderlik edersiniz.",
+      "learningStyle": "En iyi şekilde somut örneklerle, pratik yaparak ve temellerden ustalığa kadar net bir sıralamayla öğrenirsiniz.",
+      "decisionMaking": "Mevcut kanıtların yanı sıra değerleri, insani sonuçları ve ilişkisel bağlamı tartarsınız.",
+      "communicationStyle": "İletişiminiz etkileyici ve etkileşimlidir. Fikirleri derinlemesine konuşmak, enerjinizi netleştirmenize ve oluşturmanıza yardımcı olur.",
+      "relationships": "Duygusal özgünlük, karşılıklı ilgi ve yalnızca ifade edilen değil, yaşanabilecek değerler ararsınız.",
+      "friendships": "Aktif bağlantıya, paylaşılan deneyimlere, canlı alışverişe ve merakınıza katılan arkadaşlara değer veriyorsunuz.",
+      "romanticCompatibility": "Güçlü bir ilişki, dürüst onarıma yer açarken, katılım ve ortak enerji ihtiyacınıza saygı duyar. Tamamlayıcı türler, farklılıklar doğrudan tartışıldığında sizi genişletebilir.",
+      "stressManagement": "Stres altında açık döngüleri azaltın, bir sonraki küçük eylemi seçin ve yumuşak, geçici bir yapı oluşturun.",
+      "personalGrowth": "Yanıt vermeden önce duraklama alıştırması yapın ve sessiz yansımanın grup enerjisinin gizleyebileceği fikirleri ortaya çıkarmasına izin verin.",
+      "bestWorkEnvironment": "Özerkliğin, çeşitliliğin ve uyum sağlama alanının ortaya çıkan ihtiyaçlara akıllıca yanıt vermenize olanak sağladığı yerde başarılı olursunuz.",
+      "suitableCareers": [
+        "Sanatçı",
+        "Ağırlama lideri",
+        "Erken çocukluk eğitmeni",
+        "Stilist"
+      ],
+      "careersToAvoid": [
+        "İzole tekrarlanan analiz",
+        "Minimum insan temasına sahip roller"
+      ],
+      "famousPeople": "Marilyn Monroe, Elton John, Serena Williams",
+      "dailyAdvice": "Bugün empatinizi net bir sınırla veya ölçülebilir bir kriterle eşleştirin."
+    }
+  },
+  "questions": {
+    "1": "Canlı bir grup insanla vakit geçirdikten sonra kendimi enerji dolu hissediyorum.",
+    "2": "Test edilmemiş fikirlerden ziyade doğrudan deneyime ve gözlemlenebilir gerçeklere güvenirim.",
+    "3": "Bir eylem planı seçmeden önce, bir kararın insanları nasıl etkileyeceğini düşünürüm.",
+    "4": "Planlar, son teslim tarihleri ve beklentiler açıkça tanımlandığında kendimi daha sakin hissediyorum.",
+    "5": "Yoğun bir sosyal etkinliğin ardından, yenilenmiş hissetmek için yalnız başıma sessiz zamana ihtiyacım var.",
+    "6": "Doğal olarak yüzeyin altındaki kalıpları, olasılıkları ve anlamları arıyorum.",
+    "7": "Bir problemi çözerken kişisel değerlendirmelerden ziyade mantıksal tutarlılığa öncelik veririm.",
+    "8": "Erkenden sabit bir plana bağlı kalmak yerine seçeneklerimi açık tutmayı tercih ederim.",
+    "9": "Daha önce tanışmadığım insanlarla sohbete başlamayı kolay buluyorum.",
+    "10": "Başkalarının bazen gözden kaçırdığı pratik ayrıntıları fark ediyorum.",
+    "11": "Gruptaki birinin kendisini rahatsız veya dışlanmış hissettiğini hemen hissedebilirim.",
+    "12": "Önemli görevleri genellikle teslim tarihinden çok önce bitiririm.",
+    "13": "Bir grupta konuşmadan önce ne söylemek istediğimi düşünürüm.",
+    "14": "Bilinen yöntemleri korumaktan ziyade geleceğin nasıl farklı olabileceğini hayal etmek beni daha çok heyecanlandırıyor.",
+    "15": "Sonucuna katılsam bile, bir argümanı kusurları açısından incelemekten hoşlanırım.",
+    "16": "Bir programda beklenmeyen değişiklikler, yıkıcı olmaktan ziyade canlandırıcı olabilir.",
+    "17": "Bir fikri başka biriyle konuşurken genellikle daha net düşünürüm.",
+    "18": "Somut örnekler ve adım adım ayrıntılar içeren talimatları tercih ederim.",
+    "19": "Uyumu sürdürmek haklı olduğumu kanıtlamaktan daha önemli olabilir.",
+    "20": "Alanları, bilgileri veya etkinlikleri düzenli bir sistem halinde organize etmekten hoşlanırım.",
+    "21": "Uzun zamanımı kendi ilgilerime harcayarak rahatım.",
+    "22": "Çok farklı alanlardan fikirleri birbirine bağlayan teorilere ilgi duyuyorum.",
+    "23": "Sonuç bana kişisel gelmese bile tutarlı ilkeleri uygulayarak zor seçimler yapıyorum.",
+    "24": "Orijinal planımı takip etmek yerine, ilerledikçe yaklaşımımı sıklıkla uyarlarım.",
+    "25": "Etkileşimin bol olduğu bir gün genellikle beni bitkin olmaktan çok iyimser hissettiriyor.",
+    "26": "Geçmiş deneyimlerin belirli ayrıntılarını alışılmadık bir netlikle hatırlıyorum.",
+    "27": "Geribildirim verirken karşımdakinin onurunu korumaya özen gösteririm.",
+    "28": "Ne yapacağımı birkaç gün önceden bilmek hoşuma gidiyor.",
+    "29": "Tanımadığım gruplarda genellikle ilk önce başkalarının bana yaklaşmasını beklerim.",
+    "30": "Bir fikri hemen işe yarayıp yaramayacağını bilmeye gerek duymadan keşfetmekten hoşlanırım.",
+    "31": "Rahatlatıcı ama yanlış güvence yerine dürüst bir eleştiri duymayı tercih ederim.",
+    "32": "İlham patlamalarıyla çalışıyorum ve çoğu zaman son teslim tarihine yaklaşırken en üretken hale geliyorum.",
+    "33": "Tamamen kendi başıma çalışmak yerine aktif olarak işbirliği yapma fırsatlarını ararım.",
+    "34": "Güvenilirliği kanıtlanmış yöntemlere, yalnızca yeni olan yöntemlere göre değer veririm.",
+    "35": "Kişisel hikayeler beni çoğu zaman istatistiklerden daha güçlü bir şekilde ikna ediyor.",
+    "36": "Listeler veya programlar hazırlarım ve onları takip edebildiğimde tatmin olurum.",
+    "37": "Büyük bir odada dolaşmak yerine birkaç derin sohbeti tercih ederim.",
+    "38": "Metaforlar ve sembolik anlamlar bana doğal olarak geliyor.",
+    "39": "Bir durumu değerlendirirken kişisel duygularımı kanıtlardan ayırabilirim.",
+    "40": "İlginç bir şey ortaya çıktığında spontane yoldan sapmaktan hoşlanırım.",
+    "41": "Heyecan verici bir şey olduğunda ilk dürtüm bunu birisiyle paylaşmak olur.",
+    "42": "Önce çok sonra olabileceklerden ziyade şu anda olanlara odaklanıyorum.",
+    "43": "Seçimlerimi sıklıkla çevremdeki insanların ihtiyaçlarını karşılayacak şekilde ayarlarım.",
+    "44": "Bitmemiş kararlar, onları sonlandırana kadar zihnimi meşgul ediyor.",
+    "45": "Genellikle güçlü duyguları başkalarıyla tartışmadan önce özel olarak işlerim.",
+    "46": "Her uygulama detayından ziyade genel konseptle ilgileniyorum.",
+    "47": "Bir tartışmada açık mantık yürütmek benim için anlaşmayı sürdürmekten daha önemlidir.",
+    "48": "Rutin etkili olsa bile çok fazla rutin beni huzursuz ediyor.",
+    "49": "Durum gerektirdiğinde ilgi odağı olmaktan rahatım.",
+    "50": "Yeni bir beceriyi en iyi gerçek materyaller veya örneklerle uygulayarak öğrenirim.",
+    "51": "Değer verdiğim insanlara minnettarlığımı ve teşvikimi kolaylıkla ifade ederim.",
+    "52": "Karmaşık bir projeye başlamadan önce adımları ve kilometre taşlarını tanımlamayı tercih ederim.",
+    "53": "Zamanı tek başıma koruyorum çünkü denge duygum için çok önemli.",
+    "54": "Zihnim sıklıkla bir olasılıktan ilgili başka bir olasılığa atlıyor.",
+    "55": "Doğal olarak bir kuralın ona uyup uymayacağıma karar vermeden önce rasyonel olup olmadığını sorarım.",
+    "56": "Yeni bilgiler keşfettikçe gelişebilecek esnek hedefleri tercih ederim.",
+    "57": "Yeni insanlarla tanışmak genellikle korkutucu olmaktan ziyade teşvik edicidir.",
+    "58": "Çoğu zaman, tüm gerçekler ortaya çıkmadan önce bile, olayların nereye doğru gittiğine dair güçlü bir önseziye güvenirim.",
+    "59": "Kaynaklar sınırlı olduğunda birisini hayal kırıklığına uğratsa bile en etkili çözümü seçerim.",
+    "60": "Kararlar alındığında ve önümdeki yol belirlendiğinde kontrolün daha fazla elimde olduğunu hissediyorum."
+  }
+}

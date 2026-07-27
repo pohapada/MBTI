@@ -1,0 +1,871 @@
+{
+  "appName": "Impressão interna",
+  "nav": {
+    "test": "Faça o teste",
+    "about": "Sobre MBTI",
+    "history": "História",
+    "compare": "Comparar tipos"
+  },
+  "hero": {
+    "eyebrow": "Uma maneira mais clara de se entender",
+    "titleStart": "Sua mente tem um padrão.",
+    "titleAccent": "Vamos descobrir.",
+    "subtitle": "Uma avaliação cuidadosa da personalidade para descobrir como você pensa, se conecta e cresce.",
+    "start": "Comece o teste",
+    "resume": "Retome seu teste",
+    "duration": "Leva de 8 a 10 minutos",
+    "questions": "60 perguntas",
+    "private": "Privado por design",
+    "note": "Gratuito · Não é necessária conta · Resultados salvos no seu dispositivo"
+  },
+  "home": {
+    "featureTitle": "Não apenas um rótulo de quatro letras",
+    "featureSubtitle": "Obtenha um retrato detalhado de suas preferências naturais, pontos fortes e oportunidades de crescimento.",
+    "f1Title": "Veja seus padrões",
+    "f1Text": "Entenda como você recebe informações, toma decisões e recarrega as energias.",
+    "f2Title": "Cresça com intenção",
+    "f2Text": "Transforme a autoconsciência em etapas práticas para o trabalho, os relacionamentos e a vida diária.",
+    "f3Title": "Mantenha-o privado",
+    "f3Text": "Suas respostas permanecem neste dispositivo. Nenhuma conta, rastreamento ou API externa é necessária.",
+    "typesTitle": "Dezesseis maneiras de ver o mundo",
+    "typesSubtitle": "Cada tipo traz uma combinação distinta de presentes. Nenhum é melhor que outro.",
+    "ctaTitle": "Pronto para se conhecer com mais clareza?",
+    "ctaText": "Responda honestamente: não existem personalidades certas ou erradas.",
+    "factLabel": "Visão MBTI",
+    "factButton": "Outro fato",
+    "tipLabel": "Reflexão diária"
+  },
+  "test": {
+    "title": "Avaliação de personalidade",
+    "question": "Pergunta {{current}} de {{total}}",
+    "remaining": "Cerca de {{minutes}} minutos restantes",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "finish": "Veja meus resultados",
+    "saveNote": "Seu progresso é salvo automaticamente",
+    "choose": "Escolha a resposta que parece mais verdadeira na maioria das vezes.",
+    "exit": "Salvar e sair",
+    "unanswered": "Escolha uma resposta para continuar."
+  },
+  "scale": {
+    "stronglyDisagree": "Discordo totalmente",
+    "disagree": "Discordo",
+    "neutral": "Neutro",
+    "agree": "Concordo",
+    "stronglyAgree": "Concordo plenamente"
+  },
+  "result": {
+    "eyebrow": "Seu padrão de personalidade",
+    "youAre": "Você é",
+    "confidence": "Pontuação de confiança",
+    "dimensions": "Seu saldo de preferência",
+    "radar": "Assinatura de característica",
+    "wheel": "Roda da personalidade",
+    "report": "Seu retrato detalhado",
+    "favorite": "Favorito",
+    "favorited": "Salvo",
+    "share": "Compartilhar",
+    "copy": "Copiar resultado",
+    "copied": "Copiado!",
+    "png": "Baixar PNG",
+    "pdf": "Baixar PDF",
+    "retake": "Refazer o teste",
+    "compare": "Comparar tipos",
+    "history": "Ver histórico",
+    "disclaimer": "A personalidade descreve preferências, não limites. Use este resultado como ponto de partida para reflexão – não como diagnóstico."
+  },
+  "report": {
+    "overview": "Visão geral",
+    "strengths": "Pontos fortes",
+    "weaknesses": "Bordas de crescimento",
+    "careerSuggestions": "Direção de carreira",
+    "leadershipStyle": "Estilo de liderança",
+    "learningStyle": "Estilo de aprendizagem",
+    "decisionMaking": "Tomada de decisão",
+    "communicationStyle": "Estilo de comunicação",
+    "relationships": "Relacionamentos",
+    "friendships": "Amizades",
+    "romanticCompatibility": "Compatibilidade romântica",
+    "stressManagement": "Gerenciamento de estresse",
+    "personalGrowth": "Crescimento pessoal",
+    "bestWorkEnvironment": "Melhor ambiente de trabalho",
+    "suitableCareers": "Carreiras adequadas",
+    "careersToAvoid": "Carreiras a serem abordadas com atenção",
+    "famousPeople": "Pessoas famosas frequentemente digitadas",
+    "dailyAdvice": "Conselho diário"
+  },
+  "compat": {
+    "title": "Compatibilidade",
+    "subtitle": "Compare como dois estilos de personalidade podem se conectar – não um veredicto, mas um guia de conversação.",
+    "typeA": "Primeiro tipo",
+    "typeB": "Segundo tipo",
+    "friendship": "Amizade",
+    "romance": "Romance",
+    "work": "Trabalho",
+    "tips": "Dicas de comunicação",
+    "score": "{{score}}% ajuste natural",
+    "chooseDifferent": "Escolha dois tipos diferentes para comparar.",
+    "friendshipText": "Este emparelhamento pode construir confiança através de interesses partilhados e respeito pelo ritmo social de cada pessoa.",
+    "romanceText": "A química cresce quando ambos os parceiros traduzem preferências em necessidades, em vez de esperarem leitura de mentes.",
+    "workText": "Chegar a acordo sobre resultados, propriedade e regras de decisão; diferentes métodos podem então se tornar uma vantagem.",
+    "tipsText": "Nomeie sua intenção, pergunte antes de presumir e resuma o que ouviu antes de oferecer uma solução."
+  },
+  "history": {
+    "title": "Sua história",
+    "subtitle": "Os resultados permanecem privados neste dispositivo.",
+    "empty": "Nenhum resultado ainda. Suas avaliações concluídas aparecerão aqui.",
+    "view": "Ver resultado",
+    "delete": "Excluir",
+    "favorite": "Favoritos",
+    "all": "Todos os resultados",
+    "clear": "Limpar histórico",
+    "date": "{{date}} concluído"
+  },
+  "about": {
+    "title": "Sobre esta avaliação",
+    "intro": "Esta ferramenta de reflexão explora quatro pares de preferências inspirados na estrutura Myers-Briggs. Ajuda você a perceber tendências consistentes sem colocá-lo em uma caixa.",
+    "pair1": "Para onde você direciona a energia",
+    "pair2": "Como você percebe as informações",
+    "pair3": "Como você toma decisões",
+    "pair4": "Como você aborda a estrutura",
+    "ethicsTitle": "Use o resultado com sabedoria",
+    "ethicsText": "As preferências podem mudar de acordo com o contexto e ao longo do tempo. Este teste é educativo e não substitui a avaliação psicológica profissional."
+  },
+  "settings": {
+    "language": "Idioma",
+    "theme": "Tema",
+    "light": "Luz",
+    "dark": "Escuro",
+    "system": "Sistema",
+    "menu": "Abrir menu",
+    "close": "Fechar menu"
+  },
+  "common": {
+    "home": "Página inicial",
+    "back": "Voltar",
+    "close": "Fechar",
+    "yes": "Sim",
+    "no": "Não"
+  },
+  "footer": {
+    "tagline": "Conheça o seu padrão. Escreva seu próprio caminho.",
+    "privacy": "Privado, local e feito para reflexão.",
+    "copyright": "© {{year}} Impressão interna"
+  },
+  "dimensions": {
+    "E": "Extroversão",
+    "I": "Introversão",
+    "S": "Sensoriamento",
+    "N": "Intuição",
+    "T": "Pensando",
+    "F": "Sentindo",
+    "J": "Julgando",
+    "P": "Prospecção",
+    "EI": "Energia",
+    "SN": "Informação",
+    "TF": "Decisões",
+    "JP": "Estilo de vida"
+  },
+  "facts": [
+    "As preferências de personalidade descrevem o que parece natural – não o que você é capaz de fazer.",
+    "A maioria das pessoas usa ambos os lados de cada par de preferências todos os dias.",
+    "A autoconsciência funciona melhor quando aumenta a escolha em vez de criar limites.",
+    "O estresse pode tornar temporariamente mais visíveis seus hábitos menos praticados.",
+    "Uma equipe forte geralmente se beneficia de diversas maneiras diferentes de perceber e decidir."
+  ],
+  "tips": [
+    "Observe um momento hoje em que você se sente naturalmente energizado.",
+    "Pergunte a uma pessoa de confiança que força ela confia em você.",
+    "Antes de tomar uma decisão, cite as considerações lógicas e humanas.",
+    "Experimente o oposto do seu estilo de planejamento habitual para uma pequena tarefa.",
+    "Trate um estilo de comunicação diferente como informação, não como oposição."
+  ],
+  "types": {
+    "INTJ": {
+      "title": "O Arquiteto",
+      "tagline": "Estratégico, independente e silenciosamente determinado",
+      "overview": "Você naturalmente transforma possibilidades complexas em planos coerentes de longo prazo. O julgamento independente e os padrões elevados ajudam a melhorar os sistemas, enquanto a reflexão privada mantém a sua visão precisa.",
+      "strengths": [
+        "Previsão estratégica",
+        "Pensamento independente",
+        "Projeto de sistemas",
+        "Melhoria persistente"
+      ],
+      "weaknesses": [
+        "Planos superperfeitos podem",
+        "Pode subestimar os sentimentos",
+        "Impaciente com a ineficiência"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua visão estratégica e pensamento independente, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Arquiteto de sistemas",
+        "Estrategista de pesquisa",
+        "Líder de produto",
+        "Cientista de dados"
+      ],
+      "careersToAvoid": [
+        "Trabalho de serviço com script rígido",
+        "Papéis sem autonomia"
+      ],
+      "famousPeople": "Elon Musk, Jane Austen, Friedrich Nietzsche",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "INTP": {
+      "title": "O lógico",
+      "tagline": "Curioso, analítico e infinitamente inventivo",
+      "overview": "Você explora a lógica oculta por trás das ideias e gosta de construir explicações elegantes. A liberdade intelectual dá energia a você, e sua originalidade muitas vezes aparece quando uma pergunta não tem uma resposta óbvia.",
+      "strengths": [
+        "Análise conceitual",
+        "Resolução de problemas original",
+        "Honestidade intelectual",
+        "Adaptabilidade"
+      ],
+      "weaknesses": [
+        "Pode atrasar a execução",
+        "Pode parecer desapegado",
+        "Ignora detalhes da rotina"
+      ],
+      "careerSuggestions": "Procure trabalhos que utilizem sua análise conceitual e solução original de problemas, ao mesmo tempo que deixam espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Pesquisador",
+        "Engenheiro de software",
+        "Matemático",
+        "Estrategista de experiência do usuário"
+      ],
+      "careersToAvoid": [
+        "Administração altamente repetitiva",
+        "Funções orientadas por protocolo constante"
+      ],
+      "famousPeople": "Albert Einstein, Marie Curie, Bill Gates",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "ENTJ": {
+      "title": "O Comandante",
+      "tagline": "Decisivo, ambicioso e estrategicamente ousado",
+      "overview": "Você mobiliza pessoas e recursos para metas exigentes. Prioridades claras, comunicação direta e talento para estruturar ajudam você a converter a visão em progresso mensurável.",
+      "strengths": [
+        "Liderança decisiva",
+        "Planejamento estratégico",
+        "Coordenação de recursos",
+        "Comunicação confiável"
+      ],
+      "weaknesses": [
+        "Pode se mover muito rapidamente",
+        "Pode ignorar sinais emocionais",
+        "Altas expectativas"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua liderança decisiva e planejamento estratégico, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Executivo",
+        "Empreendedor",
+        "Consultor de gestão",
+        "Diretor de operações"
+      ],
+      "careersToAvoid": [
+        "Funções de suporte passivo",
+        "Trabalhar sem caminho de crescimento"
+      ],
+      "famousPeople": "Steve Jobs, Margaret Thatcher, Gordon Ramsay",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "ENTP": {
+      "title": "O debatedor",
+      "tagline": "Inventivo, enérgico e orientado para as possibilidades",
+      "overview": "Você desafia suposições e conecta ideias de maneiras inesperadas. O debate é um laboratório para você: um lugar para testar conceitos, descobrir vantagens e inventar um caminho mais inteligente a seguir.",
+      "strengths": [
+        "Ideação rápida",
+        "Debate persuasivo",
+        "Estratégia adaptativa",
+        "Localização de oportunidades"
+      ],
+      "weaknesses": [
+        "Pode abandonar o acompanhamento de rotina",
+        "Pode debater além do ponto",
+        "Resiste às restrições"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua concepção rápida e debate persuasivo, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Consultor de inovação",
+        "Diretor criativo",
+        "Empreendedor",
+        "Estrategista de produto"
+      ],
+      "careersToAvoid": [
+        "Trabalho administrativo sujeito a regras",
+        "Papéis com pouca variedade"
+      ],
+      "famousPeople": "Leonardo da Vinci, Mark Twain, Thomas Edison",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "INFJ": {
+      "title": "O Advogado",
+      "tagline": "Perspicaz, íntegro e silenciosamente compassivo",
+      "overview": "Você combina profunda empatia com uma visão interior clara de como a vida poderia melhorar. O significado é importante para você, e muitas vezes você entende as necessidades não expressas das pessoas antes que elas sejam expressas.",
+      "strengths": [
+        "Visão profunda",
+        "Escuta empática",
+        "Criatividade proposital",
+        "Compromisso de longo prazo"
+      ],
+      "weaknesses": [
+        "Absorve o estresse dos outros",
+        "Perfeccionismo privado",
+        "Precisa de tempo para confiar"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua visão profunda e escuta empática, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Conselheiro",
+        "Escritor",
+        "Psicólogo organizacional",
+        "Estrategista de impacto social"
+      ],
+      "careersToAvoid": [
+        "Vendas agressivas",
+        "Trabalho que entra em conflito com valores"
+      ],
+      "famousPeople": "Carl Jung, Martin Luther King Jr., Nelson Mandela",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "INFP": {
+      "title": "O Mediador",
+      "tagline": "Idealista, criativo e profundamente autêntico",
+      "overview": "Você navega por uma bússola interna de significado e valores pessoais. A imaginação e a empatia ajudam você a ver a história única de cada pessoa e a imaginar possibilidades mais gentis.",
+      "strengths": [
+        "Expressão criativa",
+        "Clareza de valor",
+        "Compaixão",
+        "Imaginação de mente aberta"
+      ],
+      "weaknesses": [
+        "Leva as críticas para o lado pessoal",
+        "Pode evitar logística difícil",
+        "Idealiza possibilidades"
+      ],
+      "careerSuggestions": "Procure trabalhos que utilizem sua expressão criativa e valorizem a clareza, ao mesmo tempo que deixam espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Escritor",
+        "Terapeuta",
+        "Designer",
+        "Defensor de organizações sem fins lucrativos"
+      ],
+      "careersToAvoid": [
+        "Competição acirrada",
+        "Burocracia altamente impessoal"
+      ],
+      "famousPeople": "William Shakespeare, J. R. R. Tolkien, Audrey Hepburn",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "ENFJ": {
+      "title": "O Protagonista",
+      "tagline": "Caloroso, inspirador e centrado nas pessoas",
+      "overview": "Você percebe potencial nas pessoas e naturalmente conduz o grupo em direção a um propósito comum. O incentivo expressivo e a visão social fazem com que os outros se sintam vistos e capazes.",
+      "strengths": [
+        "Motivando outros",
+        "Consciência social",
+        "Facilitação clara",
+        "Construção comunitária"
+      ],
+      "weaknesses": [
+        "Pode se estender demais para outros",
+        "Sensível à desaprovação",
+        "Pode evitar conflitos necessários"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize a motivação dos outros e a consciência social, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Professor",
+        "Líder de pessoas",
+        "Treinador",
+        "Diretor de comunicações"
+      ],
+      "careersToAvoid": [
+        "Trabalho técnico isolado",
+        "Funções sem impacto humano"
+      ],
+      "famousPeople": "Oprah Winfrey, Maya Angelou, Barack Obama",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "ENFP": {
+      "title": "O Ativista",
+      "tagline": "Entusiasmado, imaginativo e calorosamente espontâneo",
+      "overview": "Você vê a vida como um campo de possibilidades significativas. A curiosidade atrai você para novas pessoas e ideias, enquanto a autenticidade ajuda a despertar esperança e impulso criativo.",
+      "strengths": [
+        "Energia inspiradora",
+        "Conexões criativas",
+        "Comunicação empática",
+        "Exploração flexível"
+      ],
+      "weaknesses": [
+        "Dificuldade com rotina",
+        "Foco disperso",
+        "Compromete-se demais quando está animado"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua energia inspiradora e conexões criativas, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor compreendendo o panorama geral, conectando conceitos e experimentando possibilidades.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Estrategista criativo",
+        "Jornalista",
+        "Conselheiro",
+        "Contador de histórias de marca"
+      ],
+      "careersToAvoid": [
+        "Entrada repetitiva de dados",
+        "Ambientes altamente controlados"
+      ],
+      "famousPeople": "Robin Williams, Walt Disney, Anne Frank",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "ISTJ": {
+      "title": "O Inspetor",
+      "tagline": "Confiável, preciso e fundamentado de forma responsável",
+      "overview": "Você cria estabilidade por meio de observação, preparação e acompanhamento cuidadosos. Os compromissos são importantes e sua memória prática ajuda as pessoas a confiar que detalhes importantes serão abordados.",
+      "strengths": [
+        "Confiabilidade",
+        "Atenção aos detalhes",
+        "Planejamento prático",
+        "Padrões consistentes"
+      ],
+      "weaknesses": [
+        "Pode resistir a mudanças repentinas",
+        "Pode cumprir o dever sozinho",
+        "Subestima a apreciação"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua confiabilidade e atenção aos detalhes, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Auditor",
+        "Controlador de projeto",
+        "Engenheiro",
+        "Analista de operações"
+      ],
+      "careersToAvoid": [
+        "Papéis caóticos de improvisação",
+        "Trabalhe com padrões mutáveis"
+      ],
+      "famousPeople": "George Washington, Angela Merkel, Warren Buffett",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "ISFJ": {
+      "title": "O Protetor",
+      "tagline": "Atencioso, observador e silenciosamente dedicado",
+      "overview": "Você apoia as pessoas por meio de gentileza prática e atenção cuidadosa ao que as deixa confortáveis. A lealdade e uma forte memória para detalhes pessoais tornam o seu cuidado tangível.",
+      "strengths": [
+        "Serviço atencioso",
+        "Memória detalhada",
+        "Colaboração leal",
+        "Execução do paciente"
+      ],
+      "weaknesses": [
+        "Acha difícil dizer não",
+        "Evita os holofotes",
+        "Pode resistir a mudanças desconhecidas"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize seu serviço atencioso e memória detalhada, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Profissional de saúde",
+        "Bibliotecário",
+        "Líder de sucesso do cliente",
+        "Designer de interiores"
+      ],
+      "careersToAvoid": [
+        "Negociação adversária",
+        "Locais de trabalho constantemente perturbadores"
+      ],
+      "famousPeople": "Madre Teresa, Rosa Parks, Kate Middleton",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "ESTJ": {
+      "title": "O Executivo",
+      "tagline": "Organizado, direto e orientado para a ação",
+      "overview": "Você traz ordem aos objetivos compartilhados e torna as expectativas fáceis de entender. O julgamento prático e o acompanhamento decisivo ajudam os grupos a operar de forma confiável e eficiente.",
+      "strengths": [
+        "Liderança operacional",
+        "Padrões claros",
+        "Decisões rápidas",
+        "Responsabilidade"
+      ],
+      "weaknesses": [
+        "Pode parecer inflexível",
+        "Pode apressar a reflexão",
+        "Subvaloriza caminhos não convencionais"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua liderança operacional e padrões claros, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Gerente de operações",
+        "Oficial militar",
+        "Gerente financeiro",
+        "Administrador público"
+      ],
+      "careersToAvoid": [
+        "Papéis ambíguos em arte solo",
+        "Trabalhe sem resultados claros"
+      ],
+      "famousPeople": "Michelle Obama, Henry Ford, Juíza Judy",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "ESFJ": {
+      "title": "O Cônsul",
+      "tagline": "Sociável, atencioso e com espírito comunitário",
+      "overview": "Você cria pertencimento ao perceber o que as pessoas precisam e honrar as tradições compartilhadas. Seu calor se torna especialmente poderoso quando combinado com ajuda prática confiável.",
+      "strengths": [
+        "Construção de relacionamento",
+        "Cuidados práticos",
+        "Coordenação de equipe",
+        "Comunicação positiva"
+      ],
+      "weaknesses": [
+        "Precisa de apreciação",
+        "Pode personalizar o desacordo",
+        "Pode supervalorizar a convenção"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize a construção de relacionamentos e cuidados práticos, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, afrouxe um padrão, nomeie o que é controlável e deixe deliberadamente espaço para revisão.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde as prioridades são claras, os compromissos são importantes e você pode melhorar continuamente um sistema confiável.",
+      "suitableCareers": [
+        "Planejador de eventos",
+        "Enfermeira",
+        "Parceiro de RH",
+        "Gerente de comunidade"
+      ],
+      "careersToAvoid": [
+        "Pesquisa abstrata isolada",
+        "Ambientes competitivos hostis"
+      ],
+      "famousPeople": "Taylor Swift, Bill Clinton, Jennifer Garner",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "ISTP": {
+      "title": "O Virtuoso",
+      "tagline": "Calmo, engenhoso e prático",
+      "overview": "Você entende como as coisas funcionam interagindo diretamente com elas. Em situações que mudam rapidamente, a observação imparcial e a engenhosidade prática ajudam você a encontrar a solução mais limpa.",
+      "strengths": [
+        "Solução de problemas em tempo real",
+        "Visão mecânica",
+        "Calma sob pressão",
+        "Ação independente"
+      ],
+      "weaknesses": [
+        "Pode parecer imprevisível",
+        "Evita compromissos longos",
+        "Pode descartar o contexto emocional"
+      ],
+      "careerSuggestions": "Procure trabalhos que utilizem sua solução de problemas em tempo real e visão mecânica, ao mesmo tempo que deixam espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Engenheiro",
+        "Respondente de emergência",
+        "Piloto",
+        "Especialista técnico"
+      ],
+      "careersToAvoid": [
+        "Coordenação emocionalmente intensa",
+        "Administração altamente cerimonial"
+      ],
+      "famousPeople": "Clint Eastwood, Amelia Earhart, Michael Jordan",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "ISFP": {
+      "title": "O aventureiro",
+      "tagline": "Gentil, expressivo e focado no presente",
+      "overview": "Você responde à vida com uma sensibilidade tranquila e um olhar para a beleza autêntica. Em vez de impor um caminho fixo, você se adapta ao momento e protege espaço para a expressão individual.",
+      "strengths": [
+        "Sensibilidade estética",
+        "Empatia gentil",
+        "Criatividade prática",
+        "Presença flexível"
+      ],
+      "weaknesses": [
+        "Evita confronto",
+        "Subplaneja o futuro",
+        "Pode duvidar do impacto pessoal"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua sensibilidade estética e empatia gentil, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera por meio de preparação, profundidade e orientação bem ponderada, dando às pessoas espaço para trabalhar de forma independente.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é ponderada e precisa. Antecipe o contexto e o tempo para refletir e traga a sua melhor contribuição.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você prefere um círculo menor baseado em confiança, profundidade, interesses compartilhados e períodos confortáveis de silêncio.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de profundidade e independência, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique compartilhar um rascunho inicial de seu pensamento antes que pareça completo; o diálogo pode aguçá-lo em vez de diluí-lo.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Artista",
+        "Fisioterapeuta",
+        "Fotógrafo",
+        "Paisagista"
+      ],
+      "careersToAvoid": [
+        "Política corporativa agressiva",
+        "Burocracia rígida de longo prazo"
+      ],
+      "famousPeople": "Frida Kahlo, Bob Dylan, David Bowie",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    },
+    "ESTP": {
+      "title": "O empreendedor",
+      "tagline": "Ousado, perspicaz e rápido para agir",
+      "overview": "Você lê as condições imediatas com atenção e gosta de transformar os desafios do mundo real em ação. Energia, pragmatismo e confiança social tornam você eficaz quando o ritmo acelera.",
+      "strengths": [
+        "Resposta à crise",
+        "Persuasão prática",
+        "Consciência situacional",
+        "Experimentação ousada"
+      ],
+      "weaknesses": [
+        "Pode ignorar os efeitos a longo prazo",
+        "Busca estimulação",
+        "Pode agir antes de ouvir"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize sua resposta à crise e sua persuasão prática, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você testa as escolhas em relação a evidências, lógica interna e princípios consistentes antes de se comprometer.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você demonstra cuidado por meio da honestidade, soluções úteis, lealdade e respeito pela competência de outra pessoa.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Empreendedor",
+        "Líder de vendas",
+        "Paramédico",
+        "Gerente esportivo"
+      ],
+      "careersToAvoid": [
+        "Pesquisa teórica solitária",
+        "Processamento repetitivo lento"
+      ],
+      "famousPeople": "Ernest Hemingway, Madonna, Eddie Murphy",
+      "dailyAdvice": "Hoje, faça mais uma pergunta sobre como sua decisão será sentida pelas pessoas envolvidas."
+    },
+    "ESFP": {
+      "title": "O artista",
+      "tagline": "Brincalhão, generoso e vividamente engajado",
+      "overview": "Você traz calor e imediatismo às experiências. Sua sensibilidade às pessoas e à atmosfera ajuda você a criar momentos memoráveis ​​e a convidar outras pessoas para a alegria do presente.",
+      "strengths": [
+        "Calor social",
+        "Talento estético",
+        "Generosidade prática",
+        "Adaptabilidade"
+      ],
+      "weaknesses": [
+        "Evita planejamento distante",
+        "Sensível a críticas",
+        "Pode perder o foco na rotina"
+      ],
+      "careerSuggestions": "Procure um trabalho que utilize seu calor social e talento estético, ao mesmo tempo que deixa espaço para desenvolver habilidades menos praticadas.",
+      "leadershipStyle": "Você lidera de forma visível e energética, alinhando as pessoas por meio de conversas diretas e impulso compartilhado.",
+      "learningStyle": "Você aprende melhor por meio de exemplos concretos, prática e uma sequência clara dos fundamentos ao domínio.",
+      "decisionMaking": "Você pesa valores, consequências humanas e contexto relacional juntamente com as evidências disponíveis.",
+      "communicationStyle": "Sua comunicação é expressiva e interativa. Conversar sobre ideias ajuda a esclarecer e construir energia.",
+      "relationships": "Você busca autenticidade emocional, cuidado mútuo e valores que possam ser vividos – e não apenas declarados.",
+      "friendships": "Você valoriza a conexão ativa, as experiências compartilhadas, a troca animada e os amigos que se juntam à sua curiosidade.",
+      "romanticCompatibility": "Um relacionamento forte respeita sua necessidade de engajamento e energia compartilhada, ao mesmo tempo que abre espaço para reparos honestos. Tipos complementares podem expandi-lo quando as diferenças são discutidas diretamente.",
+      "stressManagement": "Sob estresse, reduza os loops abertos, escolha uma pequena ação seguinte e crie uma estrutura temporária suave.",
+      "personalGrowth": "Pratique fazer uma pausa antes de responder e deixe que a reflexão silenciosa revele ideias que a energia do grupo pode ocultar.",
+      "bestWorkEnvironment": "Você prospera onde a autonomia, a variedade e o espaço para adaptação lhe permitem responder de forma inteligente às necessidades emergentes.",
+      "suitableCareers": [
+        "Intérprete",
+        "Líder de hospitalidade",
+        "Educador de primeira infância",
+        "Estilista"
+      ],
+      "careersToAvoid": [
+        "Análise repetitiva isolada",
+        "Funções com contato humano mínimo"
+      ],
+      "famousPeople": "Marilyn Monroe, Elton John, Serena Williams",
+      "dailyAdvice": "Hoje, combine sua empatia com um limite claro ou critério mensurável."
+    }
+  },
+  "questions": {
+    "1": "Sinto-me energizado depois de passar um tempo com um grupo animado de pessoas.",
+    "2": "Confio mais na experiência direta e nos fatos observáveis do que em ideias não testadas.",
+    "3": "Considero como uma decisão afetará as pessoas antes de escolher um curso de ação.",
+    "4": "Sinto-me mais calmo quando planos, prazos e expectativas estão claramente definidos.",
+    "5": "Depois de um evento social movimentado, preciso de um tempo tranquilo sozinho para me sentir restaurado.",
+    "6": "Naturalmente procuro padrões, possibilidades e significados abaixo da superfície.",
+    "7": "Ao resolver um problema, priorizo a consistência lógica em detrimento de considerações pessoais.",
+    "8": "Prefiro manter minhas opções abertas em vez de me comprometer antecipadamente com um plano fixo.",
+    "9": "Acho fácil iniciar conversas com pessoas que não conheci antes.",
+    "10": "Percebo detalhes práticos que outras pessoas às vezes ignoram.",
+    "11": "Posso perceber rapidamente quando alguém de um grupo se sente desconfortável ou excluído.",
+    "12": "Normalmente termino tarefas importantes bem antes do prazo.",
+    "13": "Penso no que quero dizer antes de falar em grupo.",
+    "14": "Imaginar como o futuro poderia ser diferente me entusiasma mais do que preservar métodos familiares.",
+    "15": "Gosto de examinar um argumento em busca de falhas, mesmo quando concordo com sua conclusão.",
+    "16": "Mudanças inesperadas em um cronograma podem parecer revigorantes, em vez de perturbadoras.",
+    "17": "Muitas vezes penso com mais clareza enquanto converso sobre uma ideia com outra pessoa.",
+    "18": "Prefiro instruções que incluam exemplos concretos e detalhes passo a passo.",
+    "19": "Manter a harmonia pode ser mais importante do que provar que estou certo.",
+    "20": "Gosto de organizar espaços, informações ou eventos em um sistema ordenado.",
+    "21": "Sinto-me confortável em passar longos períodos de tempo absorto em meus próprios interesses.",
+    "22": "Sinto-me atraído por teorias que conectam ideias de campos muito diferentes.",
+    "23": "Faço escolhas difíceis aplicando princípios consistentes, mesmo quando o resultado parece impessoal.",
+    "24": "Muitas vezes adapto minha abordagem conforme prossigo, em vez de seguir meu plano original.",
+    "25": "Um dia com muita interação geralmente me deixa otimista, em vez de esgotado.",
+    "26": "Lembro-me de detalhes específicos de experiências passadas com uma clareza incomum.",
+    "27": "Ao dar feedback, procuro proteger a dignidade da outra pessoa.",
+    "28": "Gosto de saber o que farei com vários dias de antecedência.",
+    "29": "Em grupos desconhecidos, geralmente espero que os outros se aproximem de mim primeiro.",
+    "30": "Gosto de explorar uma ideia sem precisar saber se ela é imediatamente útil.",
+    "31": "Prefiro ouvir uma crítica honesta do que uma garantia reconfortante, mas imprecisa.",
+    "32": "Trabalho em explosões de inspiração e muitas vezes me torno mais produtivo perto do prazo.",
+    "33": "Procuro ativamente oportunidades para colaborar, em vez de trabalhar inteiramente sozinho.",
+    "34": "Eu valorizo métodos que provaram ser confiáveis em detrimento de métodos que são meramente novos.",
+    "35": "As histórias pessoais muitas vezes me convencem mais fortemente do que apenas as estatísticas.",
+    "36": "Faço listas ou horários e fico satisfeito quando consigo segui-los.",
+    "37": "Prefiro algumas conversas profundas a circular por uma sala grande.",
+    "38": "Metáforas e significados simbólicos vêm a mim naturalmente.",
+    "39": "Consigo separar os meus sentimentos pessoais das evidências ao avaliar uma situação.",
+    "40": "Gosto de fazer desvios espontâneos quando surge algo interessante.",
+    "41": "Quando algo emocionante acontece, meu primeiro impulso é compartilhar com alguém.",
+    "42": "Concentro-me primeiro no que está acontecendo agora, e não no que poderá acontecer muito mais tarde.",
+    "43": "Muitas vezes ajusto minhas escolhas para apoiar as necessidades das pessoas ao meu redor.",
+    "44": "Decisões inacabadas ocupam minha mente até que eu possa encerrá-las.",
+    "45": "Geralmente processo emoções fortes em particular antes de discuti-las com outras pessoas.",
+    "46": "Estou mais interessado no conceito geral do que em cada detalhe da implementação.",
+    "47": "Num debate, o raciocínio claro é mais importante para mim do que manter o acordo.",
+    "48": "Muita rotina me deixa inquieto, mesmo quando a rotina é eficiente.",
+    "49": "Sinto-me confortável em ser o centro das atenções quando a situação exige.",
+    "50": "Aprendo melhor uma nova habilidade praticando-a com materiais ou exemplos reais.",
+    "51": "Expresso prontamente apreço e incentivo às pessoas de quem gosto.",
+    "52": "Antes de iniciar um projeto complexo, prefiro definir as etapas e marcos.",
+    "53": "Protejo o tempo sozinho porque é essencial para o meu senso de equilíbrio.",
+    "54": "Minha mente frequentemente salta de uma possibilidade para outra possibilidade relacionada.",
+    "55": "Naturalmente pergunto se uma regra é racional antes de decidir se devo segui-la.",
+    "56": "Prefiro metas flexíveis que possam evoluir à medida que descubro novas informações.",
+    "57": "Conhecer novas pessoas geralmente parece mais estimulante do que intimidante.",
+    "58": "Muitas vezes confio num forte palpite sobre o rumo dos acontecimentos, mesmo antes de todos os factos estarem disponíveis.",
+    "59": "Quando os recursos são limitados, escolho a solução mais eficaz, mesmo que isso decepcione alguém.",
+    "60": "Sinto-me mais no controle quando as decisões são tomadas e o caminho a seguir está definido."
+  }
+}
